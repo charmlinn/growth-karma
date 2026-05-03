@@ -1,0 +1,44 @@
+database_path: data/karma.sqlite
+
+scan:
+  interval_minutes: 20
+  max_items_per_source: 8
+  max_hn_comment_depth: 2
+  max_hn_comments_per_story: 3
+
+profile:
+  # Used only to rank opportunities and shape local draft hints.
+  expertise:
+    - SaaS
+    - growth
+    - product analytics
+    - launch
+    - pricing
+    - founder experience
+
+reddit:
+  enabled: false
+  listing: new
+  subreddits:
+    - SaaS
+    - startups
+    - EntrepreneurRideAlong
+  keywords:
+    - growth
+    - launch
+    - pricing
+    - product feedback
+    - analytics
+
+hackernews:
+  enabled: true
+  feeds:
+    - askstories
+    - showstories
+    - newstories
+  keywords:
+    - startup
+    - SaaS
+    - growth
+    - analytics
+    - product
